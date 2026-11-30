@@ -4,13 +4,13 @@ An autonomous game arcade for the browser and desktop. Watch the fly try a move,
 
 ## Play in your browser
 
-Open `web/index.html` on your computer, or visit your deployed Netlify site on a phone or laptop. The fly starts playing 6×6 Sudoku immediately. Select another game to switch environments. **Pause** holds the board. **Step** pauses the game and takes one action, starting a fresh board first if the round has ended. **Speed** changes the time between automatic actions.
+Open `web/index.html` on your computer or use the [live Flight Lab demo on the portfolio](https://portxf.netlify.app/demos/flysudoku/). The fly starts playing 6×6 Sudoku immediately. Select another game to switch environments. **Pause** holds the board. **Step** pauses the game and takes one action, starting a fresh board first if the round has ended. **Speed** changes the time between automatic actions.
 
 **Train policy** updates action values as the fly plays. **Evaluate policy** freezes those values and disables random exploration. Tied actions are still chosen at random. The Sudoku agent sees legal candidates and previously rejected attempts. The environment checks its choice against the puzzle’s unique solution. The two-fly race uses dice and records finishes.
 
 Use **Save JSON** before leaving or reloading the page. **Load JSON** restores action values and round history from either edition and starts a fresh evaluation round. The board in progress is session-only. All game code runs locally in the browser.
 
-## Deploy this branch to Netlify
+## Host your own browser copy on Netlify
 
 1. In Netlify, import [Vikasyadav12960/FlySudoku](https://github.com/Vikasyadav12960/FlySudoku) from GitHub.
 2. Select the branch containing those files. Leave **Base directory** and **Build command** empty. The included `netlify.toml` sets **Publish directory** to `web`. No environment variables or functions are needed.
@@ -43,4 +43,6 @@ Or double-click **PLAY.cmd**. Install Python 3.11+ with Tcl/Tk if needed. No pac
 
 The visual reference is [HEREISCB/flybrain](https://github.com/HEREISCB/flybrain): watch a fly act in an environment and inspect its behavior. Flight Lab uses an original Tkinter interface and a small contextual bandit with 12% training exploration. It does not implement FlyBrain's biological neural simulation.
 
-Run the checks with `python -m unittest test_arcade -v`.
+## Check an update
+
+Run the desktop tests with `python -m unittest test_arcade -v`. In the browser, pause near the end of a round and press **Step** to finish it. Press **Step** again. The next round should show one move and stay paused.
