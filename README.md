@@ -4,7 +4,7 @@ An autonomous game arcade for the browser and desktop. Watch the fly try a move,
 
 ## Play in your browser
 
-Open `web/index.html` on your computer, or visit your deployed Netlify site on a phone or laptop. The fly starts playing 6×6 Sudoku immediately. Select another game to switch environments. **Pause** holds the board, **Step** takes one action, and **Speed** changes the time between actions.
+Open `web/index.html` on your computer, or visit your deployed Netlify site on a phone or laptop. The fly starts playing 6×6 Sudoku immediately. Select another game to switch environments. **Pause** holds the board. **Step** pauses the game and takes one action, starting a fresh board first if the round has ended. **Speed** changes the time between automatic actions.
 
 **Train policy** updates action values as the fly plays. **Evaluate policy** freezes those values and disables random exploration. Tied actions are still chosen at random. The Sudoku agent sees legal candidates and previously rejected attempts. The environment checks its choice against the puzzle’s unique solution. The two-fly race uses dice and records finishes.
 
