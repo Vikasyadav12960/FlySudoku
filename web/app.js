@@ -139,8 +139,11 @@ function fresh() {
   world=new worlds[game](); moves=0; done=false; last=null; position=null; events.length=0;
   log('Fresh round'); update(); schedule();
 }
-function tick() {
-  if (done) { fresh(); return; }
+function tick(manual = false) {
+  if (done) {
+    fresh();
+    if (!manual) return;
+  }
   const table=brain.values[game], [action,key]=choose(table,world.actions(),training);
   last=world.move(action); moves++; done=last.done;
   if (training && game!=='Snakes & Ladders') learn(table,key,last.reward);
@@ -165,7 +168,7 @@ games.forEach((name,i) => {
 });
 $('mode').onchange=() => { training=$('mode').value==='train'; fresh(); };
 $('play').onclick=() => { paused=!paused; update(); schedule(); };
-$('step').onclick=() => { paused=true; clearTimeout(timer); tick(); };
+$('step').onclick=() => { paused=true; clearTimeout(timer); tick(true); };
 $('speed').onchange=schedule;
 $('restart').onclick=fresh;
 $('save').onclick=() => {
