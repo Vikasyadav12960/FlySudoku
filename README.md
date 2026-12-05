@@ -48,3 +48,7 @@ The visual reference is [HEREISCB/flybrain](https://github.com/HEREISCB/flybrain
 Run the desktop tests with `python -m unittest test_arcade -v`. In the browser, pause near the end of a round and press **Step** to finish it. Press **Step** again. The next round should show one move and stay paused.
 
 The original 4×4 experiment has its own environment tests. From `FlySudoku_v0.1`, run `python -m unittest discover -s tests -v`. Its training checkpoints are separate from Flight Lab’s browser and desktop result files.
+
+## Contributing
+
+Keep each commit focused on one logical change. Include the tests and documentation that explain that change in the same commit.
