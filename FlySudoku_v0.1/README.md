@@ -1,45 +1,6 @@
-# 🪰 FlySudoku
+# FlySudoku 0.1
 
-### An experimental journey into learning through trial and error.
-
-<p align="center">
-  <strong>Can a simple learning agent discover how to solve Sudoku without being taught the solution?</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Experimental-8B5CF6?style=for-the-badge" alt="Experimental Project">
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/Dependencies-None-16A34A?style=for-the-badge" alt="No external dependencies">
-  <img src="https://img.shields.io/badge/Status-v0.1.0-64748B?style=for-the-badge" alt="Version 0.1.0">
-</p>
-
----
-
-## 🧠 About
-
-**FlySudoku** is an experimental reinforcement-learning project built to explore how an agent can improve its decisions through interaction, rewards, and mistakes.
-
-Instead of using a pretrained Sudoku solver, the agent begins without a learned strategy. It explores possible actions, receives feedback from the environment, and updates its action preferences.
-
-The goal is not simply to solve Sudoku.
-
-The goal is to experiment with learning itself.
-
-## 🎯 Research Direction
-
-This project is part of a larger exploration into biologically inspired artificial intelligence and neural learning.
-
-The long-term direction is to investigate whether a simulated neural system can gradually develop useful decision-making abilities through experience.
-
-Sudoku is the first experimental environment.
-
-**The broader ambition:**
-- 🧩 Experiment with learning through trial and error.
-- 🧠 Investigate reward-driven decision-making.
-- 🔬 Study how learning behaviour changes with experience.
-- ♟️ Eventually explore more complex environments, including chess.
-
-> FlySudoku is an early experimental prototype, not a biologically accurate brain simulation.
+The 4×4 Sudoku agent learns action preferences from rewards. The desktop interface lets you train the agent and evaluate a saved checkpoint.
 
 ## ✨ Features
 
@@ -175,19 +136,3 @@ These limitations are part of the research roadmap.
 - [ ] Explore integration with FlyBrain neural activity.
 - [ ] Investigate more complex environments.
 - [ ] Begin chess experimentation.
-
-## 🔬 Philosophy
-
-> Don't teach the agent the answer. Build an environment where it can discover better decisions.
-
-FlySudoku is an experiment in understanding the process behind learning, not just the final result.
-
-Every failure is feedback. Every experiment is data. Every improvement is a step forward.
-
----
-
-<p align="center">
-  <strong>🪰 FlySudoku — Learning begins with the first mistake.</strong>
-  <br>
-  <sub>Built as an independent learning and research experiment.</sub>
-</p>
